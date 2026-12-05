@@ -1,16 +1,16 @@
-<p align="center"><img src="docs/ikon.png" width="96" alt="Verksted icon"></p>
+<p align="center"><img src="docs/ikon.png" width="96" alt="Town icon"></p>
 
-<h1 align="center">Verksted</h1>
+<h1 align="center">Town</h1>
 
 <p align="center"><b>See the work, not the chat.</b><br>An endless canvas on your Mac. Your agents work behind the cards; what they make sits on top.</p>
 
-<p align="center"><a href="https://github.com/martinibsen/verksted/releases/latest/download/Verksted.dmg"><b>Download for Mac</b></a> · <a href="https://verksted.dev">verksted.dev</a></p>
+<p align="center"><a href="https://github.com/martinibsen/town/releases/latest/download/Town.dmg"><b>Download for Mac</b></a> · <a href="https://gototown.dev">gototown.dev</a></p>
 
-![Verksted: threads as cards on one canvas](docs/app.jpg)
+![Town: threads as cards on one canvas](docs/app.jpg)
 
 ## What it does
 
-Most agent tools show you terminals. Verksted shows you what the agents made: a draft, a number, a page.
+Most agent tools show you terminals. Town shows you what the agents made: a draft, a number, a page.
 
 - **Every thread is a card.** Finished or not, all of them sit on one canvas you can take in at a glance.
 - **A chief of staff.** Tell it what you want; it starts threads, keeps track of them and tells you what is waiting on you.
@@ -22,9 +22,11 @@ Most agent tools show you terminals. Verksted shows you what the agents made: a 
 
 ## Install
 
-1. [Download Verksted.dmg](https://github.com/martinibsen/verksted/releases/latest/download/Verksted.dmg).
-2. Open it and drag Verksted to Applications.
-3. Open Verksted. It is signed and notarized by Apple, so it opens like any other app.
+1. [Download Town.dmg](https://github.com/martinibsen/town/releases/latest/download/Town.dmg).
+2. Open it and drag Town to Applications.
+3. Open Town. It is signed and notarized by Apple, so it opens like any other app.
+
+Town was called Verksted until version 0.2.0. Your canvas and threads come with you: Town opens your Verksted data where it is.
 
 Requires a Mac with Apple Silicon and Claude Code or Codex installed (or a Claude API key).
 
